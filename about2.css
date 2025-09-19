@@ -1,0 +1,45 @@
+body {
+      font-family: "Comic Sans MS", Cursive, sans-serif;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+    }
+
+    nav {
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: navy;
+      margin: 0 5px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-top: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    video {
+      display: block;
+      margin: 20px 0;
+      border: 2px solid #666;
+    }
+
+    footer {
+      border-top: 1px solid #ccc;
+      margin-top: 20px;
+      padding-top: 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
